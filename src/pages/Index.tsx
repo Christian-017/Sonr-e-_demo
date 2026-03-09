@@ -11,7 +11,7 @@ import ContactSection from "@/components/ContactSection";
 import FAQSection from "@/components/FAQSection";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
-import WhatsAppButton from "@/components/WhatsAppButton";
+import ChatWidget from "@/components/ChatWidget";
 
 const Index = () => (
   <>
@@ -28,7 +28,7 @@ const Index = () => (
     <FAQSection />
     <FinalCTA />
     <Footer />
-    <WhatsAppButton />
+    <ChatWidget />
   </>
 );
 
