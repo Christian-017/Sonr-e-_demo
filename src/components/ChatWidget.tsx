@@ -8,11 +8,11 @@ interface Message {
   content: string;
 }
 
-const WEBHOOK_URL = "https://n8n.srv881242.hstgr.cloud/webhook/chat-sonrie";
+const WEBHOOK_URL = "https://n8n.srv881242.hstgr.cloud/webhook/chatbot-clínica-dental";
 const TIMEOUT_MS = 90_000;
 
 const WELCOME_MESSAGE =
-  "¡Hola! Bienvenido a la clínica estética Natural Clinic. Soy Sara, tu recepcionista virtual. Para poder ayudarte, ¿me podrías otorgar tu nombre completo y número de teléfono, por favor?";
+  "Hola, bienvenido a la Clínica Dental Sonríe+. Soy Sofía, tu recepcionista virtual. ¿En qué puedo ayudarte hoy?";
 
 const ERROR_TIMEOUT =
   "Disculpa, estoy teniendo un problema técnico. Por favor, inténtalo de nuevo en unos segundos.";
